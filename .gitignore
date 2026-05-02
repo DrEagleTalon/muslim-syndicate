@@ -1,0 +1,22 @@
+# Generated outputs — regenerate with build.sh
+published/
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python (if scripts added later)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Pandoc temporary files
+*.tmp
