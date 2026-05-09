@@ -998,7 +998,7 @@ syndicates, environmental and land-use disputes within the community's
 assets, medical ethics disputes arising within the clinic, educational
 disputes, and any other civil matter the parties submit.
 
-Criminal matters are handled separately (section 10.3 below). Matters
+Criminal matters are handled separately (Section F100.030 below). Matters
 involving non-members or matters where state law requires state
 adjudication (serious crimes, child custody in most jurisdictions, some
 property matters) are referred to state processes, with the syndicate's
@@ -1612,6 +1612,52 @@ al-shura.
 
 
 
+### ⚠️ F100.220 — Defense and Security Limits [WIP]
+
+> **STATUS: PLACEHOLDER — NEEDS DRAFTING [WIP]**
+>
+> The framework rejects paramilitary behavior. Define the line in operational terms.
+>
+> Rules to articulate:
+>
+> - The defense and safety council is for emergency response and community safety, not militia activity
+> - No weapons training conducted in the syndicate's name unless lawful, transparent, and approved by shura specifically for safety purposes (e.g., licensed self-defense instruction)
+> - No offensive activity of any kind
+> - No secret cells or compartmentalized chains of authority
+> - No uniforms implying state or military authority
+> - No surveillance of members
+> - No cooperation with extremist groups (cross-reference F130 — What This Is Not)
+> - Coordination with civil emergency services when appropriate
+> - The defense council is recallable like any other council
+>
+> This protects the project from state repression and from internal adventurists.
+>
+> *Remove the [WIP] marker once drafted.*
+
+
+
+### ⚠️ F100.230 — Coalition Covenant Rules [WIP]
+
+> **STATUS: PLACEHOLDER — NEEDS DRAFTING [WIP]**
+>
+> Sister organizations need procedure. Cross-reference F090.050 (non-Muslim allies) for the principled basis; this section operationalizes it.
+>
+> Procedures to articulate:
+>
+> - Written coalition agreements with each sister organization
+> - Defined shared work areas and divisions of labor
+> - Non-negotiable Islamic boundaries listed explicitly
+> - No demand that Muslims endorse haram in order to participate in coalition
+> - No demand that allies adopt Islamic creed to participate
+> - Process for ending coalition gracefully
+> - Dispute process between syndicate and sister organization (likely tahkim with mutually agreed arbitrators)
+> - Protection of Jews, Christians, atheists, and others from harassment within shared work spaces and projects
+> - Reporting and accountability obligations between coalition partners
+>
+> *Remove the [WIP] marker once drafted.*
+
+
+
 ### ⚠️ F100.240 — Education and Tarbiyah Curriculum [WIP]
 
 > **STATUS: PLACEHOLDER — NEEDS DRAFTING [WIP]**
@@ -1655,52 +1701,6 @@ al-shura.
 > - Cross-reference F100.180 evidence rules
 >
 > This must be explicit and operational. Vague aspirations have failed Muslim children for too long.
->
-> *Remove the [WIP] marker once drafted.*
-
-
-
-### ⚠️ F100.220 — Defense and Security Limits [WIP]
-
-> **STATUS: PLACEHOLDER — NEEDS DRAFTING [WIP]**
->
-> The framework rejects paramilitary behavior. Define the line in operational terms.
->
-> Rules to articulate:
->
-> - The defense and safety council is for emergency response and community safety, not militia activity
-> - No weapons training conducted in the syndicate's name unless lawful, transparent, and approved by shura specifically for safety purposes (e.g., licensed self-defense instruction)
-> - No offensive activity of any kind
-> - No secret cells or compartmentalized chains of authority
-> - No uniforms implying state or military authority
-> - No surveillance of members
-> - No cooperation with extremist groups (cross-reference F130 — What This Is Not)
-> - Coordination with civil emergency services when appropriate
-> - The defense council is recallable like any other council
->
-> This protects the project from state repression and from internal adventurists.
->
-> *Remove the [WIP] marker once drafted.*
-
-
-
-### ⚠️ F100.230 — Coalition Covenant Rules [WIP]
-
-> **STATUS: PLACEHOLDER — NEEDS DRAFTING [WIP]**
->
-> Sister organizations need procedure. Cross-reference F090.050 (non-Muslim allies) for the principled basis; this section operationalizes it.
->
-> Procedures to articulate:
->
-> - Written coalition agreements with each sister organization
-> - Defined shared work areas and divisions of labor
-> - Non-negotiable Islamic boundaries listed explicitly
-> - No demand that Muslims endorse haram in order to participate in coalition
-> - No demand that allies adopt Islamic creed to participate
-> - Process for ending coalition gracefully
-> - Dispute process between syndicate and sister organization (likely tahkim with mutually agreed arbitrators)
-> - Protection of Jews, Christians, atheists, and others from harassment within shared work spaces and projects
-> - Reporting and accountability obligations between coalition partners
 >
 > *Remove the [WIP] marker once drafted.*
 
